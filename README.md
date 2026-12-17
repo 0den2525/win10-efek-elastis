@@ -42,6 +42,10 @@ Mengganti profil tidak menimpa cadangan itu.
 
 Perubahan langsung diberitahukan ke Windows lewat `SystemParametersInfo`, jadi sebagian besar efek terasa tanpa logout.
 
+## Optimasi performa
+
+Profil seimbang di [win10-optimasi-performa](https://github.com/0den2525/win10-optimasi-performa) tidak mengubah animasi ini. Profil Performa dan Game di sana mematikan animasi; pulihkan dulu sebelum menyalakan lagi efek elastis.
+
 ## Batas yang jujur
 
 Windows 10 tidak membuka kurva pegas (spring) compositor Windows 11 lewat registri. Minimize di Windows 11 terasa “membal” karena animasinya memang digambar dengan fisika pegas di dalam sistem. Skrip ini memaksimalkan animasi yang memang disediakan Windows 10: fade, slide, dan jeda yang lebih empuk. Itu sudah cukup terasa, tetapi bukan salinan 1:1 dari DWM Windows 11.
